@@ -50,6 +50,9 @@ app.get("/matchmaking/filter", MatchmakingController.getMatchmakingFilter);
 // ================= USER =================
 
 app.post('/user/login', UserController.login);
+app.get("/", (req, res) => {
+  res.send("API ONLINE 🚀");
+});
 app.get('/user/config', (req, res) => { res.json({}); });
 app.get('/usersettings', UserController.getSettings);
 app.post('/user/updateusername', UserController.updateUsername);
